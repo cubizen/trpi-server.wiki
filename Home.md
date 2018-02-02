@@ -1,4 +1,3 @@
-# Tritium documentations
-EN  https://cubizen.gitbooks.io/tritium-document/
+Tritium documentations:https://cubizen.gitbooks.io/tritium-document/
 
-中文 https://cubizen.gitbooks.io/tritium-document-cn/
+Tritium的中文文档:https://cubizen.gitbooks.io/tritium-document-cn/
